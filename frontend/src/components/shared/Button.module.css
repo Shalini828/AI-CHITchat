@@ -1,0 +1,11 @@
+button {
+  background: #00bcd4;
+  color: black;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00e5ff;
+}

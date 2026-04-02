@@ -1,0 +1,99 @@
+.parent {
+  color: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8vw;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.parent_reverse {
+  height: 100vh;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between; /* ✅ SAME */
+  padding: 0 8vw;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+
+  width: 50%;
+  max-width: 550px; /* 🔥 IMPORTANT */
+}
+.div2 {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.div1 h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+
+.div1 h2 {
+  font-size: 1.8rem;
+  color: #00e5ff;
+  letter-spacing: 2px;
+}
+
+.div1 p {
+  font-size: 1.2rem;
+  color: #aaa;
+  line-height: 1.6;
+  max-width: 500px;
+  word-break: normal; 
+}
+
+/* IMAGE FIX */
+.img {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.img > img {
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+.logo img {
+  width: 40px;
+  height: auto;
+}
+
+.btn {
+  background: #00bcd4;
+  color: black;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  align-self: flex-start;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #00e5ff;
+}
