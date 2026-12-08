@@ -126,20 +126,6 @@ http://localhost:5173
 
 ---
 
-## 📸 Screenshots
-
-(Add screenshots here later for better portfolio impact)
-
----
-
-## 📌 Future Improvements
-
-* 🧾 Chat sidebar (history navigation)
-* 🌙 Dark/Light mode toggle
-* ⚡ Streaming responses (like ChatGPT)
-* 📱 Mobile responsiveness improvements
-* 🚀 Deployment (Vercel + Render)
-
 ---
 
 ## ⭐ If you like this project
